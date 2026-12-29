@@ -1,0 +1,143 @@
+:root {
+  --navy: #1c3a63;
+  --text-muted: #5c6b7a;
+  --gold: #c9973a;
+}
+
+.nn-picker-title {
+  margin: 0 0 10px;
+  color: #000000;
+  font-size: 0.88rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.st-key-nn_neurons button {
+  width: 100% !important;
+  min-height: 2.5rem !important;
+  border: 1px solid var(--navy) !important;
+  border-radius: 8px !important;
+  background: var(--navy) !important;
+  color: #ffffff !important;
+}
+
+.st-key-nn_neurons button[kind="primary"],
+.st-key-nn_neurons [data-testid="stBaseButton-primary"] {
+  border: 1px solid #9b7229 !important;
+  background: #c9973a !important;
+}
+
+.st-key-nn_gallery [data-testid="stImage"],
+.st-key-nn_draw [data-testid="stImage"] {
+  display: flex !important;
+  justify-content: center !important;
+}
+
+.nn-gallery-title {
+  margin: 0 0 10px;
+  color: var(--navy);
+  font-size: 1.05rem;
+}
+
+.nn-panel-title {
+  width: 100%;
+  margin: 0 0 12px;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+.nn-canvas-title {
+  width: 220px;
+}
+
+.nn-preview-placeholder {
+  margin-inline: auto;
+  background: #000000;
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.nn-preview-square {
+  width: 220px;
+  height: 220px;
+}
+
+.nn-preview-latent {
+  width: 280px;
+  height: 150px;
+  max-width: 100%;
+}
+
+.nn-active-summary {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  box-sizing: border-box;
+  background: #f7f9fc;
+  border: 1px solid #d7e1ee;
+  border-radius: 10px;
+}
+
+.nn-active-title {
+  margin-bottom: 9px;
+  color: var(--navy);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.nn-active-chips {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.nn-active-chip {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 6px;
+  padding: 7px 8px;
+  color: var(--navy);
+  background: #ffffff;
+  border: 1px solid #d7e1ee;
+  border-radius: 8px;
+}
+
+.nn-active-rank {
+  grid-row: 1 / span 2;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  color: #ffffff;
+  background: #6f7d90;
+  border-radius: 50%;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.nn-active-chip:first-child {
+  border-color: rgba(201, 151, 58, 0.55);
+  background: #fffaf0;
+}
+
+.nn-active-chip:first-child .nn-active-rank {
+  background: var(--gold);
+}
+
+.nn-active-name {
+  overflow: hidden;
+  color: var(--text-muted);
+  font-size: 0.68rem;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nn-active-chip strong {
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
