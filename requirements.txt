@@ -1,0 +1,6 @@
+streamlit>=1.44
+torch
+numpy
+matplotlib
+pillow
+streamlit-drawable-canvas-fix>=0.9.8
